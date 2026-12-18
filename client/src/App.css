@@ -1,0 +1,475 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f6f5fc;
+  color: #25243a;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  height: 75px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+  box-shadow: 0 2px 15px rgba(40, 30, 90, 0.05);
+}
+
+.dashboard-header h2 {
+  color: #6554d9;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.dashboard-header button {
+  background: #6554d9;
+  color: white;
+  border: none;
+  padding: 11px 24px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dashboard-content {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 25px;
+}
+
+.dashboard-content h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.dashboard-content h2 {
+  margin: 28px 0 18px;
+  font-size: 21px;
+}
+
+.task-overview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.task-overview div {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(40, 30, 90, 0.05);
+}
+
+.task-overview h3 {
+  font-size: 30px;
+  color: #6554d9;
+  margin-bottom: 8px;
+}
+
+.task-overview p {
+  color: #77758b;
+  font-size: 14px;
+}
+
+.dashboard-content input,
+.dashboard-content textarea,
+.dashboard-content select {
+  width: 100%;
+  padding: 13px 15px;
+  margin: 8px 0;
+  border: 1px solid #e4e1ef;
+  border-radius: 9px;
+  background: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.dashboard-content input:focus,
+.dashboard-content textarea:focus,
+.dashboard-content select:focus {
+  border-color: #6554d9;
+}
+
+.dashboard-content form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(40, 30, 90, 0.05);
+}
+
+.dashboard-content button {
+  background: #6554d9;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 5px;
+}
+
+.dashboard-content button:hover,
+.dashboard-header button:hover {
+  background: #4c3bbd;
+}
+
+.task-card {
+  background: white;
+  padding: 23px;
+  margin: 15px 0;
+  border-radius: 14px;
+  border: 1px solid #eeebf5;
+  box-shadow: 0 4px 15px rgba(40, 30, 90, 0.04);
+}
+
+.task-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.task-card p {
+  color: #77758b;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 750px) {
+  .task-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-content {
+    padding: 0 15px;
+  }
+
+  .dashboard-header {
+    padding: 0 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .task-overview {
+    grid-template-columns: 1fr;
+  }
+}
+/* Three task cards in one row */
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.task-card {
+  margin: 0;
+  min-width: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 750px) {
+  .task-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .task-list {
+    grid-template-columns: 1fr;
+  }
+}
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+/* Fix input text visibility */
+.dashboard-content input,
+.dashboard-content textarea,
+.dashboard-content select {
+  color: #25243a !important;
+  background-color: #ffffff !important;
+}
+
+/* Fix placeholder visibility */
+.dashboard-content input::placeholder,
+.dashboard-content textarea::placeholder {
+  color: #888888 !important;
+  opacity: 1;
+}
+
+/* Fix dropdown options */
+.dashboard-content select option {
+  color: #25243a;
+  background-color: #ffffff;
+}
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.task-card {
+  width: 100%;
+  min-height: 190px;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 750px) {
+  .task-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .task-list {
+    grid-template-columns: 1fr;
+  }
+}
+/* Full-width website layout */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 40px 4%;
+}
+
+/* Full-width header */
+.dashboard-header {
+  width: 100%;
+  padding: 0 4%;
+}
+
+/* LOGIN AND REGISTER PAGE */
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #f6f5fc;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.auth-container h1 {
+  color: #6554d9;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.auth-container > p {
+  color: #77758b;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.auth-card {
+  width: 100%;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(40, 30, 90, 0.08);
+  text-align: left;
+}
+
+.auth-card h2 {
+  text-align: center;
+  color: #25243a;
+  margin-bottom: 25px;
+  font-size: 23px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e4e1ef;
+  border-radius: 9px;
+  background: white;
+  color: #25243a;
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: #6554d9;
+}
+
+.auth-card input::placeholder {
+  color: #999;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  background: #6554d9;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.auth-card button:hover {
+  background: #4c3bbd;
+}
+
+.auth-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.toggle-text {
+  text-align: center;
+  color: #77758b;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.toggle-text span {
+  color: #6554d9;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-card .message {
+  text-align: center;
+  color: #6554d9;
+  margin-top: 15px;
+  font-size: 14px;
+}
+/* Make date and time picker icons visible */
+.dashboard-content input[type="date"],
+.dashboard-content input[type="datetime-local"] {
+  color: #25243a !important;
+  color-scheme: light;
+}
+
+.dashboard-content input[type="date"]::-webkit-calendar-picker-indicator,
+.dashboard-content input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0);
+  opacity: 0.8;
+  cursor: pointer;
+}
+/* Custom title font */
+.app .auth-container h1 {
+  font-family: "Georgia", serif !important;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Custom tagline font */
+.app .auth-container > p {
+  font-family: "Courier New", monospace !important;
+  font-size: 16px;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+/* SEPARATE PROFILE PAGE */
+
+.profile-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #f6f5fc;
+  padding: 35px 5%;
+}
+
+.profile-page > button {
+  background: #6554d9;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.profile-section {
+  max-width: 650px;
+  margin: 0 auto;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(40, 30, 90, 0.07);
+}
+
+.profile-section h2 {
+  color: #6554d9;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.profile-section h3 {
+  color: #25243a;
+  margin: 30px 0 15px;
+}
+
+.profile-section label {
+  display: block;
+  margin-top: 15px;
+  color: #55536b;
+  font-weight: 600;
+}
+
+.profile-section input {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #e4e1ef;
+  border-radius: 9px;
+  background: white;
+  color: #25243a;
+}
+
+.profile-section button {
+  background: #6554d9;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  margin-top: 18px;
+}
